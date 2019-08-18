@@ -2,7 +2,7 @@ Passwords are created using [`Phalcon\Security::hash()`](https://github.com/phal
 
 
 
-## Installing ##
+## Installing
 
 Install using Composer:
 
@@ -16,9 +16,9 @@ Install using Composer:
 
 
 
-## Example ##
+## Example
 
-### Model ###
+### Model
 
 ```php
 namespace Models;
@@ -34,7 +34,7 @@ class Users extends Model
 }
 ```
 
-### DI ###
+### DI
 
 ```php
 use Models\Users;
@@ -55,7 +55,7 @@ $di->set(
 );
 ```
 
-### Your Code ###
+### Your Code
 
 ```php
 use Phalcon\Mvc\Controller;
