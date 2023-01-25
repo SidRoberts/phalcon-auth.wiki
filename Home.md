@@ -1,4 +1,4 @@
-Passwords are created using [`Phalcon\Security::hash()`](https://github.com/phalcon/cphalcon/blob/phalcon-v2.0.6/phalcon/security.zep#L151) and verified using [`Phalcon\Security::checkHash()`](https://github.com/phalcon/cphalcon/blob/phalcon-v2.0.6/phalcon/security.zep#L245).
+Passwords are created using [`Phalcon\Encryption\Security::hash()`](https://github.com/phalcon/cphalcon/blob/v5.0.0/phalcon/Encryption/Security.zep#L413) and verified using [`Phalcon\Encryption\Security::checkHash()`](https://github.com/phalcon/cphalcon/blob/v5.0.0/phalcon/Encryption/Security.zep#L133).
 
 
 
